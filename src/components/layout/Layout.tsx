@@ -6,7 +6,7 @@ import Footer from "./Footer"
 
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
-  const [theme, setTheme] = useState(localStorage.getItem("theme") || "light")
+  const [theme, setTheme] = useState(localStorage.getItem("theme") || "green")
 
   useEffect(() => {
     if (theme === "dark") {
